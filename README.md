@@ -5,7 +5,7 @@ Dit is mijn examenrepository voor het vak Webdesign.
 ## Over mij 
 -**Naam:** POEJR
 -**Klas:** 6ADB
--**Schooljaar:** 2024-2025
+-**Schooljaar:** 2025-2026
 
 
 
